@@ -1,42 +1,7 @@
 {
   "username": "ITPetya",
-  "fetched_at": "2026-11-28T06:25:24.674024+00:00",
+  "fetched_at": "2026-11-29T06:25:58.696758+00:00",
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1854,14 +1819,19 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0,
-      "level": 0
+      "count": 41,
+      "level": 4
+    },
+    {
+      "date": "2026-11-29",
+      "count": 7,
+      "level": 1
     }
   ],
   "stats": {
-    "total": 710,
-    "current_streak": 91,
-    "longest_streak": 91,
+    "total": 758,
+    "current_streak": 93,
+    "longest_streak": 93,
     "best_day": {
       "date": "2026-08-18",
       "count": 44,
@@ -1880,7 +1850,7 @@
       "2026-08": 244,
       "2026-09": 68,
       "2026-10": 114,
-      "2026-11": 86
+      "2026-11": 134
     }
   }
 }
